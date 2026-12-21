@@ -1,4 +1,547 @@
 {
-  "status": "not_run",
-  "message": "Run the GitHub Actions workflow to populate the repository."
+  "updatedAt": "2026-12-21T17:46:50.086228+00:00",
+  "sourcesTotal": 116,
+  "sourcesSucceeded": 70,
+  "sourcesFailed": 46,
+  "appsFetched": 15738,
+  "appsPublished": 2669,
+  "duplicateGroups": 1168,
+  "successfulSources": [
+    {
+      "url": "https://fastsign.dev/repo.lite.json",
+      "resolved": "https://fastsign.dev/repo.lite.json",
+      "apps": 998
+    },
+    {
+      "url": "https://fastsign.dev/repo.lite.altstore.json",
+      "resolved": "https://fastsign.dev/repo.lite.altstore.json",
+      "apps": 99
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
+      "apps": 1988
+    },
+    {
+      "url": "https://pokemmo.eu/altstore/",
+      "resolved": "https://pokemmo.com/altstore/",
+      "apps": 1
+    },
+    {
+      "url": "https://altstore.oatmealdome.me",
+      "resolved": "https://altstore.oatmealdome.me",
+      "apps": 2
+    },
+    {
+      "url": "https://wuxu1.github.io/wuxu-complete-plus.json",
+      "resolved": "https://wuxu1.github.io/wuxu-complete-plus.json",
+      "apps": 37
+    },
+    {
+      "url": "https://ipa.cypwn.xyz/cypwn.json",
+      "resolved": "https://ipa.cypwn.xyz/cypwn.json",
+      "apps": 209
+    },
+    {
+      "url": "https://community-apps.sidestore.io/sidecommunity.json",
+      "resolved": "https://community-apps.sidestore.io/sidecommunity.json",
+      "apps": 23
+    },
+    {
+      "url": "https://tiny.one/SpotC",
+      "resolved": "https://raw.githubusercontent.com/yodaluca23/SpotC-AltStore-Repo/main/AltStore%20Repo.json",
+      "apps": 3
+    },
+    {
+      "url": "https://css.eyz.ink/appstore",
+      "resolved": "https://css.eyz.ink/appstore",
+      "apps": 0
+    },
+    {
+      "url": "https://xitrix.github.io/iTorrent/AltStore.json",
+      "resolved": "https://xitrix.github.io/iTorrent/AltStore.json",
+      "apps": 1
+    },
+    {
+      "url": "https://ish.app/altstore.json",
+      "resolved": "https://ish.app/altstore.json",
+      "apps": 1
+    },
+    {
+      "url": "https://repository.apptesters.org",
+      "resolved": "https://repository.apptesters.org",
+      "apps": 10830
+    },
+    {
+      "url": "https://repo.madari.media/nightly/repo.json",
+      "resolved": "https://repo.madari.media/nightly/repo.json",
+      "apps": 1
+    },
+    {
+      "url": "https://github.com/dvntm0/AltStore/raw/refs/heads/main/feather.json",
+      "resolved": "https://raw.githubusercontent.com/dvntm0/AltStore/refs/heads/main/feather.json",
+      "apps": 13
+    },
+    {
+      "url": "https://raw.githubusercontent.com/notrifty1/riftysrepo/refs/heads/main/reposource.json",
+      "resolved": "https://raw.githubusercontent.com/notrifty1/riftysrepo/refs/heads/main/reposource.json",
+      "apps": 43
+    },
+    {
+      "url": "https://altstore.oatmealdome.me/",
+      "resolved": "https://altstore.oatmealdome.me/",
+      "apps": 2
+    },
+    {
+      "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
+      "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
+      "apps": 4
+    },
+    {
+      "url": "https://repo.owo.network/",
+      "resolved": "https://repo.owo.network/",
+      "apps": 182
+    },
+    {
+      "url": "https://apps.altstore.io/",
+      "resolved": "https://cdn.altstore.io/file/altstore/apps.json",
+      "apps": 6
+    },
+    {
+      "url": "https://bit.ly/Altstore-complete",
+      "resolved": "https://quarksources.github.io/altstore-complete.json",
+      "apps": 8
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Auties00/Artemis/refs/heads/main/source.json",
+      "resolved": "https://raw.githubusercontent.com/Auties00/Artemis/refs/heads/main/source.json",
+      "apps": 1
+    },
+    {
+      "url": "https://bunduuk.github.io/altstore-source/apps.json",
+      "resolved": "https://bunduuk.github.io/altstore-source/apps.json",
+      "apps": 18
+    },
+    {
+      "url": "https://get.furaffinity.app/altstore-world/",
+      "resolved": "https://get.furaffinity.app/altstore-world/",
+      "apps": 1
+    },
+    {
+      "url": "https://ipa.cypwn.xyz/cypwn_ts.json",
+      "resolved": "https://ipa.cypwn.xyz/cypwn_ts.json",
+      "apps": 127
+    },
+    {
+      "url": "https://enmity-mod.github.io/repo/altstore.json",
+      "resolved": "https://enmity-mod.github.io/repo/altstore.json",
+      "apps": 1
+    },
+    {
+      "url": "https://github.com/khcrysalis/Feather/raw/main/app-repo.json",
+      "resolved": "https://raw.githubusercontent.com/claration/feather/main/app-repo.json",
+      "apps": 1
+    },
+    {
+      "url": "https://therealfoxster.github.io/altsource/apps.json",
+      "resolved": "https://therealfoxster.github.io/altsource/apps.json",
+      "apps": 2
+    },
+    {
+      "url": "https://hottubapp.io/altstore",
+      "resolved": "https://hottubapp.io/altstore",
+      "apps": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Nyasami/Ksign/refs/heads/main/repo.json",
+      "resolved": "https://raw.githubusercontent.com/Nyasami/Ksign/refs/heads/main/repo.json",
+      "apps": 1
+    },
+    {
+      "url": "https://alts.lao.sb",
+      "resolved": "https://alts.lao.sb/source.json",
+      "apps": 1
+    },
+    {
+      "url": "https://buildbot.libretro.com/stable/altstore.json",
+      "resolved": "https://buildbot.libretro.com/stable/altstore.json",
+      "apps": 1
+    },
+    {
+      "url": "https://theodyssey.dev/altstore/odysseysource.json",
+      "resolved": "https://theodyssey.dev/altstore/odysseysource.json",
+      "apps": 2
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
+      "resolved": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
+      "apps": 18
+    },
+    {
+      "url": "https://alt.crystall1ne.dev",
+      "resolved": "https://alt.crystall1ne.dev",
+      "apps": 2
+    },
+    {
+      "url": "https://pokemmo.com/altstore/",
+      "resolved": "https://pokemmo.com/altstore/",
+      "apps": 1
+    },
+    {
+      "url": "https://provenance-emu.com/apps.json",
+      "resolved": "https://provenance-emu.com/apps.json",
+      "apps": 3
+    },
+    {
+      "url": "https://quarksources.github.io/dist/quantumsource.min.json",
+      "resolved": "https://quarksources.github.io/dist/quantumsource.min.json",
+      "apps": 38
+    },
+    {
+      "url": "https://bit.ly/Quantumsource-plus",
+      "resolved": "https://quarksources.github.io/quantumsource++.json",
+      "apps": 35
+    },
+    {
+      "url": "https://quarksources.github.io/quarksource-cracked.json",
+      "resolved": "https://quarksources.github.io/quarksource-cracked.json",
+      "apps": 5
+    },
+    {
+      "url": "https://randomblock1.com/altstore/apps.json",
+      "resolved": "https://randomblock1.com/altstore/apps.json",
+      "apps": 8
+    },
+    {
+      "url": "https://spotc-repo.yodaluca.dev/AltStore%20Repo.json",
+      "resolved": "https://spotc-repo.yodaluca.dev/AltStore%20Repo.json",
+      "apps": 3
+    },
+    {
+      "url": "https://taurine.app/altstore/taurinestore.json",
+      "resolved": "https://taurine.app/altstore/taurinestore.json",
+      "apps": 1
+    },
+    {
+      "url": "https://alt.getutm.app",
+      "resolved": "https://alt.getutm.app",
+      "apps": 2
+    },
+    {
+      "url": "https://wuxu1.github.io/wuxu-complete.json",
+      "resolved": "https://wuxu1.github.io/wuxu-complete.json",
+      "apps": 37
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Balackburn/YTLitePlusAltstore/main/apps.json",
+      "resolved": "https://raw.githubusercontent.com/Balackburn/YTLitePlusAltstore/main/apps.json",
+      "apps": 1
+    },
+    {
+      "url": "https://azu0609.github.io/repo/altstore_repo.json",
+      "resolved": "https://azu0609.github.io/repo/altstore_repo.json",
+      "apps": 7
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cbruegg/altstore-source/refs/heads/main/source.json",
+      "resolved": "https://raw.githubusercontent.com/cbruegg/altstore-source/refs/heads/main/source.json",
+      "apps": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/nyx.json",
+      "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/nyx.json",
+      "apps": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/theta.json",
+      "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/theta.json",
+      "apps": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/apps.json",
+      "resolved": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/apps.json",
+      "apps": 1
+    },
+    {
+      "url": "https://esign.yyyue.xyz/app.json",
+      "resolved": "https://esign.yyyue.xyz/app.json",
+      "apps": 1
+    },
+    {
+      "url": "https://apps.nabzclan.vip/repos/altstore.php",
+      "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
+      "apps": 320
+    },
+    {
+      "url": "https://apps.sidestore.io/",
+      "resolved": "https://apps.sidestore.io/",
+      "apps": 1
+    },
+    {
+      "url": "https://burritosoftware.github.io/altstore/channels/burritosource.json",
+      "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
+      "apps": 7
+    },
+    {
+      "url": "https://connect.sidestore.io/apps.json",
+      "resolved": "https://connect.sidestore.io/apps.json",
+      "apps": 8
+    },
+    {
+      "url": "https://driftywinds.github.io/repos/esign.json",
+      "resolved": "https://driftywinds.github.io/repos/esign.json",
+      "apps": 3
+    },
+    {
+      "url": "https://gbox.run/Public/Source.json",
+      "resolved": "https://gbox.run/Public/Source.json",
+      "apps": 0
+    },
+    {
+      "url": "https://qingsongqian.github.io/all.html",
+      "resolved": "https://qingsongqian.github.io/all.html",
+      "apps": 59
+    },
+    {
+      "url": "https://quarksources.github.io/quantumsource++.json",
+      "resolved": "https://quarksources.github.io/quantumsource++.json",
+      "apps": 35
+    },
+    {
+      "url": "https://quarksources.github.io/quantumsource.json",
+      "resolved": "https://quarksources.github.io/quantumsource.json",
+      "apps": 38
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Omni-Development/The-Omni-Repository/refs/heads/main/app-repo.json",
+      "resolved": "https://raw.githubusercontent.com/Omni-Development/The-Omni-Repository/refs/heads/main/app-repo.json",
+      "apps": 116
+    },
+    {
+      "url": "https://raw.githubusercontent.com/RealBlackAstronaut/CelestialRepo/main/CelestialRepo.json",
+      "resolved": "https://raw.githubusercontent.com/RealBlackAstronaut/CelestialRepo/main/CelestialRepo.json",
+      "apps": 6
+    },
+    {
+      "url": "https://raw.githubusercontent.com/TheNightmanCodeth/chromium-ios/master/altstore-source.json",
+      "resolved": "https://raw.githubusercontent.com/TheNightmanCodeth/chromium-ios/master/altstore-source.json",
+      "apps": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/WhySooooFurious/Ultimate-Sideloading-Guide/refs/heads/main/app-repo.json",
+      "resolved": "https://raw.githubusercontent.com/WhySooooFurious/Ultimate-Sideloading-Guide/refs/heads/main/app-repo.json",
+      "apps": 6
+    },
+    {
+      "url": "https://raw.githubusercontent.com/YourName028/System-Apps/main/repo.json",
+      "resolved": "https://raw.githubusercontent.com/YourName028/System-Apps/main/repo.json",
+      "apps": 3
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
+      "resolved": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
+      "apps": 6
+    },
+    {
+      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "resolved": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "apps": 1
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
+      "apps": 347
+    },
+    {
+      "url": "https://website.burrito.software/altstore/channels/burritosource.json",
+      "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
+      "apps": 7
+    }
+  ],
+  "failedSources": [
+    {
+      "url": "https://fastsign.dev/repo.json",
+      "error": "response exceeds size limit"
+    },
+    {
+      "url": "https://flyinghead.github.io/flycast-builds/altstore.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://qnblackcat.github.io/AltStore/apps.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arichornloveralt/arichornloveralt.github.io/main/apps.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/whoeevee/EeveeSpotify/swift/repo.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://aio.yippee.rip/repo.json",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://repo.whoeevee.com/esign",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "error": "not a supported JSON feed"
+    },
+    {
+      "url": "https://repo.realmzer.xyz",
+      "error": "HTTP Error 522: <none>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Gliddd4/gliddd4-repo/refs/heads/main/app.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://repo.chungchi365.com/repo.json",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zigwangles/zigwangles-repo/refs/heads/main/app-repo.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AntonP29/AntonP29-Repo/refs/heads/main/repo.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://balackburn.github.io/Apollo/apps.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://appmarket.tech/altstore.json",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'appmarket.tech'. (_ssl.c:1011)>"
+    },
+    {
+      "url": "https://altstore.ignitedemulator.com",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/refs/heads/main/apps.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://repo.ethsign.fyi",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://alt.thatstel.la/",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://cranci.tech/repo.json",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://dvntm0.github.io/AltStore/raw/refs/heads/main/esign.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://floridaman7588.me/altjb/altsource.json",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://hann8n.github.io/JackCracks/MovieboxPro.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://ia601404.us.archive.org/11/items/ms_20220903/MS.json",
+      "error": "not a supported JSON feed"
+    },
+    {
+      "url": "https://ia601407.us.archive.org/11/items/ms_20220903/MS.json",
+      "error": "not a supported JSON feed"
+    },
+    {
+      "url": "https://ia601505.us.archive.org/10/items/motoca-store/Motoca%20Store.json",
+      "error": "not a supported JSON feed"
+    },
+    {
+      "url": "https://ikghd.site/repo.json",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://ipa.thuthuatjb.com/repo",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://ittza7aa.com/repo.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://lo-cafe/winston-altstore/main/apps.json",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "url": "https://madari.media/nightly/repo.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://nabzclan.vip/repos/esign.php",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/actuallyaridan/NeoFreeBird/refs/heads/main/AltSource.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arichornloverALT/arichornloveralt.github.io/main/apps2.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qnblackcat/AltStore/gh-pages/apps.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/sinceohsix/lcdl-repo/refs/heads/main/repo.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssalggnikool/.github/refs/heads/main/b.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://repo.starfiles.co",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://repo.ucerts.io",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://repo.zsign.app/repo.json",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://repos.yattee.stream/alt/apps.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://rickowens.su/repo.json",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://tweakrain.pages.dev/ios/altstore.json",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://www.sachcharak.com/esign/repo/RAK.json",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/refs/heads/main/apps.json",
+      "error": "response exceeds size limit"
+    }
+  ]
 }
