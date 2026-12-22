@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T23:58:14.768746+00:00",
+  "updatedAt": "2026-12-22T05:11:55.541356+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 70,
-  "sourcesFailed": 46,
-  "appsFetched": 28370,
-  "appsPublished": 2611,
-  "duplicateGroups": 1419,
+  "sourcesSucceeded": 69,
+  "sourcesFailed": 47,
+  "appsFetched": 25901,
+  "appsPublished": 2407,
+  "duplicateGroups": 1407,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 998
+      "apps": 999
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 94
+      "apps": 96
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -40,7 +40,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 210
+      "apps": 209
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
@@ -70,7 +70,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10835
+      "apps": 10839
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -96,11 +96,6 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
-    },
-    {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -273,11 +268,6 @@
       "apps": 1
     },
     {
-      "url": "https://apps.nabzclan.vip/repos/altstore.php",
-      "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
-      "apps": 320
-    },
-    {
       "url": "https://apps.sidestore.io/",
       "resolved": "https://apps.sidestore.io/",
       "apps": 1
@@ -353,6 +343,11 @@
       "apps": 6
     },
     {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
+      "apps": 347
+    },
+    {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
@@ -386,6 +381,10 @@
     {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "error": "not a supported JSON feed"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -430,6 +429,10 @@
     {
       "url": "https://alt.thatstel.la/",
       "error": "not a supported JSON feed"
+    },
+    {
+      "url": "https://apps.nabzclan.vip/repos/altstore.php",
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -529,10 +532,6 @@
     },
     {
       "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "error": "<urlopen error timed out>"
     },
     {
