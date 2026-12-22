@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_BYTES = 18 * 1024 * 1024
+MAX_BYTES = 100 * 1024 * 1024
 UA = "sn00py-repository-builder/1.0"
 
 def txt(v):
@@ -95,11 +95,11 @@ def normalize(raw, source, final):
         cleanvers.append(out)
     if not cleanvers: return None
     bundle = txt(first(raw, "bundleIdentifier", "bundle_id", "bundleId", "identifier", "packageName"))
-    if not bundle: bundle = "sn00py.unknown." + hashlib.sha1((name+source).encode()).hexdigest()[:12]
+    if not bundle: bundle = "sn00py.unknown." + hashlib.sha1((source+name).encode()).hexdigest()[:12]
     app = {"name": name, "bundleIdentifier": bundle, "developerName": developer,
            "localizedDescription": desc,
            "versions": sorted(cleanvers, key=lambda x: vkey(x["version"]), reverse=True),
-           "_identity": identity(name), "_source": source}
+           "_identity": bundle.lower(), "_source": source}
     if icon: app["iconURL"] = icon
     tint = txt(first(raw, "tintColor", "tint_color"))
     if tint: app["tintColor"] = tint
@@ -127,7 +127,7 @@ def main():
         print("No compatible apps fetched; refusing to overwrite existing apps.json.")
         return 2
     groups = {}
-    for app in found: groups.setdefault(app["_identity"] or app["bundleIdentifier"].lower(), []).append(app)
+    for app in found: groups.setdefault(app["bundleIdentifier"].lower(), []).append(app)
     merged = []
     for key, group in groups.items():
         def score(a):
