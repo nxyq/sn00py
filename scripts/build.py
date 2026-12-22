@@ -99,7 +99,7 @@ def normalize(raw, source, final):
     app = {"name": name, "bundleIdentifier": bundle, "developerName": developer,
            "localizedDescription": desc,
            "versions": sorted(cleanvers, key=lambda x: vkey(x["version"]), reverse=True),
-           "_identity": bundle.lower(), "_source": source}
+           "_identity": identity(name), "_source": source}
     if icon: app["iconURL"] = icon
     tint = txt(first(raw, "tintColor", "tint_color"))
     if tint: app["tintColor"] = tint
