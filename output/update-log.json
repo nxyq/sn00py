@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T10:40:06.496371+00:00",
+  "updatedAt": "2026-12-22T10:47:41.654511+00:00",
   "sourcesTotal": 116,
   "sourcesSucceeded": 71,
   "sourcesFailed": 45,
-  "appsFetched": 44541,
-  "appsPublished": 3522,
-  "duplicateGroups": 1780,
+  "appsFetched": 42389,
+  "appsPublished": 4596,
+  "duplicateGroups": 2213,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
@@ -75,7 +75,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10843
+      "apps": 10844
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -101,11 +101,6 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
-    },
-    {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -358,6 +353,11 @@
       "apps": 6
     },
     {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "resolved": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "apps": 349
+    },
+    {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
@@ -387,6 +387,10 @@
     {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "error": "not a supported JSON feed"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -530,10 +534,6 @@
     },
     {
       "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "error": "<urlopen error timed out>"
     },
     {
