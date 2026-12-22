@@ -1,12 +1,17 @@
 {
-  "updatedAt": "2026-12-22T05:11:55.541356+00:00",
+  "updatedAt": "2026-12-22T10:35:25.007634+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 69,
-  "sourcesFailed": 47,
-  "appsFetched": 25901,
-  "appsPublished": 2407,
-  "duplicateGroups": 1407,
+  "sourcesSucceeded": 72,
+  "sourcesFailed": 44,
+  "appsFetched": 44888,
+  "appsPublished": 3672,
+  "duplicateGroups": 1847,
   "successfulSources": [
+    {
+      "url": "https://fastsign.dev/repo.json",
+      "resolved": "https://fastsign.dev/repo.json",
+      "apps": 16161
+    },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
@@ -15,7 +20,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 96
+      "apps": 95
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -40,7 +45,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 209
+      "apps": 210
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
@@ -70,7 +75,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10839
+      "apps": 10843
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -96,6 +101,11 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -268,6 +278,11 @@
       "apps": 1
     },
     {
+      "url": "https://apps.nabzclan.vip/repos/altstore.php",
+      "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
+      "apps": 320
+    },
+    {
       "url": "https://apps.sidestore.io/",
       "resolved": "https://apps.sidestore.io/",
       "apps": 1
@@ -355,10 +370,6 @@
   ],
   "failedSources": [
     {
-      "url": "https://fastsign.dev/repo.json",
-      "error": "response exceeds size limit"
-    },
-    {
       "url": "https://flyinghead.github.io/flycast-builds/altstore.json",
       "error": "HTTP Error 404: Not Found"
     },
@@ -381,10 +392,6 @@
     {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
-    },
-    {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "error": "not a supported JSON feed"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -429,10 +436,6 @@
     {
       "url": "https://alt.thatstel.la/",
       "error": "not a supported JSON feed"
-    },
-    {
-      "url": "https://apps.nabzclan.vip/repos/altstore.php",
-      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -540,7 +543,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/refs/heads/main/apps.json",
-      "error": "response exceeds size limit"
+      "error": "HTTP Error 404: Not Found"
     }
   ]
 }
