@@ -127,7 +127,7 @@ def main():
         print("No compatible apps fetched; refusing to overwrite existing apps.json.")
         return 2
     groups = {}
-    for app in found: groups.setdefault(app["bundleIdentifier"].lower(), []).append(app)
+    for app in found: groups.setdefault((app["bundleIdentifier"].lower(), app["_identity"]), []).append(app)
     merged = []
     for key, group in groups.items():
         def score(a):
