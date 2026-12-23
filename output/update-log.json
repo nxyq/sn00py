@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T00:08:15.087962+00:00",
+  "updatedAt": "2026-12-23T06:07:50.250732+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 72,
-  "sourcesFailed": 44,
-  "appsFetched": 34685,
-  "appsPublished": 4759,
-  "duplicateGroups": 2314,
+  "sourcesSucceeded": 71,
+  "sourcesFailed": 45,
+  "appsFetched": 44788,
+  "appsPublished": 4639,
+  "duplicateGroups": 2255,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16418
+      "apps": 16408
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -20,7 +20,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 99
+      "apps": 108
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -75,7 +75,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10856
+      "apps": 10860
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -110,7 +110,7 @@
     {
       "url": "https://repo.owo.network/",
       "resolved": "https://repo.owo.network/",
-      "apps": 183
+      "apps": 154
     },
     {
       "url": "https://apps.altstore.io/",
@@ -308,6 +308,11 @@
       "apps": 0
     },
     {
+      "url": "https://ipa.thuthuatjb.com/repo",
+      "resolved": "https://ipa.thuthuatjb.com/repo/",
+      "apps": 10477
+    },
+    {
       "url": "https://qingsongqian.github.io/all.html",
       "resolved": "https://qingsongqian.github.io/all.html",
       "apps": 59
@@ -351,16 +356,6 @@
       "url": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "resolved": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "apps": 6
-    },
-    {
-      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "resolved": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "apps": 1
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
-      "apps": 347
     },
     {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
@@ -435,7 +430,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "not a supported JSON feed"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -472,10 +467,6 @@
     {
       "url": "https://ikghd.site/repo.json",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://ipa.thuthuatjb.com/repo",
-      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://ittza7aa.com/repo.json",
@@ -531,11 +522,19 @@
     },
     {
       "url": "https://rickowens.su/repo.json",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
