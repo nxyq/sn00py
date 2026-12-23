@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-22T19:48:00.682467+00:00",
+  "updatedAt": "2026-12-23T00:08:15.087962+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 73,
-  "sourcesFailed": 43,
-  "appsFetched": 45154,
-  "appsPublished": 4821,
-  "duplicateGroups": 2338,
+  "sourcesSucceeded": 72,
+  "sourcesFailed": 44,
+  "appsFetched": 34685,
+  "appsPublished": 4759,
+  "duplicateGroups": 2314,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16419
+      "apps": 16418
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 999
+      "apps": 997
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 95
+      "apps": 99
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -45,7 +45,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 209
+      "apps": 210
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
@@ -75,7 +75,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10850
+      "apps": 10856
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -308,11 +308,6 @@
       "apps": 0
     },
     {
-      "url": "https://ipa.thuthuatjb.com/repo",
-      "resolved": "https://ipa.thuthuatjb.com/repo/",
-      "apps": 10477
-    },
-    {
       "url": "https://qingsongqian.github.io/all.html",
       "resolved": "https://qingsongqian.github.io/all.html",
       "apps": 59
@@ -440,7 +435,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "not a supported JSON feed"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -477,6 +472,10 @@
     {
       "url": "https://ikghd.site/repo.json",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://ipa.thuthuatjb.com/repo",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://ittza7aa.com/repo.json",
@@ -532,7 +531,7 @@
     },
     {
       "url": "https://rickowens.su/repo.json",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
