@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T23:57:27.536145+00:00",
+  "updatedAt": "2026-12-24T04:17:42.770744+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 71,
-  "sourcesFailed": 45,
-  "appsFetched": 42695,
-  "appsPublished": 4817,
-  "duplicateGroups": 2279,
+  "sourcesSucceeded": 72,
+  "sourcesFailed": 44,
+  "appsFetched": 42703,
+  "appsPublished": 4819,
+  "duplicateGroups": 2284,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16482
+      "apps": 16487
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -75,7 +75,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10870
+      "apps": 10872
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -353,6 +353,11 @@
       "apps": 6
     },
     {
+      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "resolved": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "apps": 1
+    },
+    {
       "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
       "apps": 347
@@ -478,7 +483,7 @@
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "url": "https://madari.media/nightly/repo.json",
@@ -531,10 +536,6 @@
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
