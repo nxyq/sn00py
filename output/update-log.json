@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-24T11:34:54.320033+00:00",
+  "updatedAt": "2026-12-24T17:57:51.151021+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 69,
-  "sourcesFailed": 47,
-  "appsFetched": 44843,
-  "appsPublished": 4654,
-  "duplicateGroups": 2239,
+  "sourcesSucceeded": 72,
+  "sourcesFailed": 44,
+  "appsFetched": 42744,
+  "appsPublished": 4820,
+  "duplicateGroups": 2289,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16493
+      "apps": 16504
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -20,7 +20,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 91
+      "apps": 99
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -48,6 +48,11 @@
       "apps": 210
     },
     {
+      "url": "https://community-apps.sidestore.io/sidecommunity.json",
+      "resolved": "https://community-apps.sidestore.io/sidecommunity.json",
+      "apps": 23
+    },
+    {
       "url": "https://tiny.one/SpotC",
       "resolved": "https://raw.githubusercontent.com/yodaluca23/SpotC-AltStore-Repo/main/AltStore%20Repo.json",
       "apps": 3
@@ -70,7 +75,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10878
+      "apps": 10883
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -96,11 +101,6 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
-    },
-    {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -278,9 +278,19 @@
       "apps": 320
     },
     {
+      "url": "https://apps.sidestore.io/",
+      "resolved": "https://apps.sidestore.io/",
+      "apps": 1
+    },
+    {
       "url": "https://burritosoftware.github.io/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
+    },
+    {
+      "url": "https://connect.sidestore.io/apps.json",
+      "resolved": "https://connect.sidestore.io/apps.json",
+      "apps": 8
     },
     {
       "url": "https://driftywinds.github.io/repos/esign.json",
@@ -348,6 +358,11 @@
       "apps": 1
     },
     {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
+      "apps": 347
+    },
+    {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
@@ -361,10 +376,6 @@
     {
       "url": "https://qnblackcat.github.io/AltStore/apps.json",
       "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "url": "https://community-apps.sidestore.io/sidecommunity.json",
-      "error": "Remote end closed connection without response"
     },
     {
       "url": "https://raw.githubusercontent.com/arichornloveralt/arichornloveralt.github.io/main/apps.json",
@@ -381,6 +392,10 @@
     {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "error": "not a supported JSON feed"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -427,16 +442,8 @@
       "error": "not a supported JSON feed"
     },
     {
-      "url": "https://apps.sidestore.io/",
-      "error": "Remote end closed connection without response"
-    },
-    {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "url": "https://connect.sidestore.io/apps.json",
-      "error": "Remote end closed connection without response"
     },
     {
       "url": "https://cranci.tech/repo.json",
@@ -529,10 +536,6 @@
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
