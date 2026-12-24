@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-24T17:57:51.151021+00:00",
+  "updatedAt": "2026-12-24T22:24:27.246015+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 72,
-  "sourcesFailed": 44,
-  "appsFetched": 42744,
-  "appsPublished": 4820,
-  "duplicateGroups": 2289,
+  "sourcesSucceeded": 73,
+  "sourcesFailed": 43,
+  "appsFetched": 45243,
+  "appsPublished": 4829,
+  "duplicateGroups": 2331,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16504
+      "apps": 16506
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -20,7 +20,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 99
+      "apps": 94
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -101,6 +101,11 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -394,10 +399,6 @@
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "error": "not a supported JSON feed"
-    },
-    {
       "url": "https://repo.realmzer.xyz",
       "error": "HTTP Error 522: <none>"
     },
@@ -531,7 +532,7 @@
     },
     {
       "url": "https://rickowens.su/repo.json",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
