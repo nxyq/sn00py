@@ -113,4 +113,4 @@ https://web.archive.org/web/20210225095501if_/https://appybois.com/
 https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/
 https://website.burrito.software/altstore/channels/burritosource.json
 https://www.sachcharak.com/esign/repo/RAK.json
-https://raw.githubusercontent.com/aressignrepo/aressignrepo/refs/heads/main/apps.json
+https://ipa.aressign.com/snapshots/v1/directory-aressign.json
