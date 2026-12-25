@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T02:47:52.146934+00:00",
+  "updatedAt": "2026-12-25T09:45:31.169840+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 72,
-  "sourcesFailed": 44,
-  "appsFetched": 43339,
-  "appsPublished": 4821,
-  "duplicateGroups": 2292,
+  "sourcesSucceeded": 70,
+  "sourcesFailed": 46,
+  "appsFetched": 43008,
+  "appsPublished": 4644,
+  "duplicateGroups": 2216,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16507
+      "apps": 16516
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -20,7 +20,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 90
+      "apps": 94
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -45,7 +45,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 209
+      "apps": 210
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
@@ -75,7 +75,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10883
+      "apps": 10886
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -353,16 +353,6 @@
       "apps": 6
     },
     {
-      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "resolved": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "apps": 1
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
-      "apps": 347
-    },
-    {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
@@ -536,6 +526,14 @@
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
