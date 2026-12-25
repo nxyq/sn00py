@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-24T22:24:27.246015+00:00",
+  "updatedAt": "2026-12-25T02:47:52.146934+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 73,
-  "sourcesFailed": 43,
-  "appsFetched": 45243,
-  "appsPublished": 4829,
-  "duplicateGroups": 2331,
+  "sourcesSucceeded": 72,
+  "sourcesFailed": 44,
+  "appsFetched": 43339,
+  "appsPublished": 4821,
+  "duplicateGroups": 2292,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16506
+      "apps": 16507
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -20,7 +20,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 94
+      "apps": 90
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -45,7 +45,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 210
+      "apps": 209
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
@@ -101,11 +101,6 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
-    },
-    {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -310,7 +305,7 @@
     {
       "url": "https://ipa.thuthuatjb.com/repo",
       "resolved": "https://ipa.thuthuatjb.com/repo/",
-      "apps": 10477
+      "apps": 11079
     },
     {
       "url": "https://qingsongqian.github.io/all.html",
@@ -397,6 +392,10 @@
     {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "error": "not a supported JSON feed"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -532,7 +531,7 @@
     },
     {
       "url": "https://rickowens.su/repo.json",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
