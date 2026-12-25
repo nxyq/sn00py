@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_BYTES = 100 * 1024 * 1024
-UA = "sn00py-repository-builder/1.0"
+UA = "sn00pyUFX/1.0"
 
 def txt(v):
     return html.unescape(str(v)).strip() if isinstance(v, (str, int, float)) else ""
@@ -108,6 +108,23 @@ def normalize(raw, source, final):
         app["screenshotURLs"] = [urljoin(final, txt(x)) for x in shots if txt(x)]
     return app
 
+def flatten(found):
+    """One entry per unique download URL, so every build is listed."""
+    seen = {}
+    for app in found:
+        for v in app["versions"]:
+            url = v["downloadURL"]
+            if url in seen: continue
+            entry = {k: app[k] for k in ("name", "bundleIdentifier", "developerName", "iconURL", "tintColor") if k in app}
+            entry["localizedDescription"] = app.get("localizedDescription", "")[:300]
+            entry["version"] = v["version"]
+            entry["downloadURL"] = url
+            entry["size"] = v.get("size", 0)
+            if v.get("date"): entry["versionDate"] = v["date"]
+            entry["versions"] = [v]
+            seen[url] = entry
+    return sorted(seen.values(), key=lambda a: a["name"].casefold())
+
 def main():
     urls = [x.strip() for x in (ROOT/"config/repositories.txt").read_text().splitlines() if x.strip() and not x.startswith("#")]
     found, ok, failed = [], [], []
@@ -126,6 +143,7 @@ def main():
     if not found:
         print("No compatible apps fetched; refusing to overwrite existing apps.json.")
         return 2
+    flat = flatten(found)  # before merging, which edits the grouped records
     groups = {}
     for app in found: groups.setdefault((app["bundleIdentifier"].lower(), app["_identity"]), []).append(app)
     merged = []
@@ -146,13 +164,20 @@ def main():
     output = {"name":"sn00py",
       "description":"Largest repository for all signers. Automatically updated via GitHub. Assets belong to respective owners.",
       "iconURL":"https://qu.ax/x/wL3MZ.png", "apps":merged}
-    (ROOT/"output/apps.json").write_text(json.dumps(output, ensure_ascii=False, indent=2)+"\n")
+    def save(filename, apps):
+        data = json.dumps(dict(output, apps=apps), ensure_ascii=False, separators=(",", ":")) + "\n"
+        size = len(data.encode("utf-8", "replace"))
+        if size > 95 * 1024 * 1024:  # GitHub rejects files over 100 MB
+            raise SystemExit("%s is %d MB, too large for GitHub" % (filename, size // 2**20))
+        (ROOT/"output"/filename).write_text(data, encoding="utf-8", errors="replace")
+    save("apps.json", flat)            # every build
+    save("apps-grouped.json", merged)  # one entry per app, with version history
     log = {"updatedAt":datetime.now(timezone.utc).isoformat(), "sourcesTotal":len(urls),
       "sourcesSucceeded":len(ok), "sourcesFailed":len(failed), "appsFetched":len(found),
-      "appsPublished":len(merged), "duplicateGroups":sum(len(g)>1 for g in groups.values()),
+      "appsPublished":len(flat), "appsGrouped":len(merged), "duplicateGroups":sum(len(g)>1 for g in groups.values()),
       "successfulSources":ok, "failedSources":failed}
     (ROOT/"output/update-log.json").write_text(json.dumps(log, ensure_ascii=False, indent=2)+"\n")
-    print("Published %d apps from %d/%d sources." % (len(merged), len(ok), len(urls)))
+    print("Published %d builds (%d grouped apps) from %d/%d sources." % (len(flat), len(merged), len(ok), len(urls)))
     return 0
 
 if __name__ == "__main__": sys.exit(main())
