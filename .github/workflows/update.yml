@@ -27,9 +27,9 @@ jobs:
         run: python scripts/build.py
       - name: Publish changes
         run: |
-          git config user.name "github-actions[bot]"
+          git config user.name "snoopy-ufx[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output/apps.json output/update-log.json
+          git add output/apps.json output/apps-grouped.json output/update-log.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: update sn00py repository"
             git push
