@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-26T19:17:12.058075+00:00",
+  "updatedAt": "2026-12-26T22:51:43.266661+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 72,
-  "sourcesFailed": 44,
-  "appsFetched": 45601,
-  "appsPublished": 43229,
-  "appsGrouped": 4684,
-  "duplicateGroups": 2266,
+  "sourcesSucceeded": 71,
+  "sourcesFailed": 45,
+  "appsFetched": 45273,
+  "appsPublished": 42885,
+  "appsGrouped": 4375,
+  "duplicateGroups": 2241,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16553
+      "apps": 16556
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 998
+      "apps": 997
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 121
+      "apps": 123
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10897
+      "apps": 10899
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -105,7 +105,7 @@
     },
     {
       "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
       "apps": 2502
     },
     {
@@ -279,11 +279,6 @@
       "apps": 1
     },
     {
-      "url": "https://apps.nabzclan.vip/repos/altstore.php",
-      "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
-      "apps": 334
-    },
-    {
       "url": "https://apps.sidestore.io/",
       "resolved": "https://apps.sidestore.io/",
       "apps": 1
@@ -439,6 +434,10 @@
       "error": "not a supported JSON feed"
     },
     {
+      "url": "https://apps.nabzclan.vip/repos/altstore.php",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+    },
+    {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
@@ -488,7 +487,7 @@
     },
     {
       "url": "https://nabzclan.vip/repos/esign.php",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
     },
     {
       "url": "https://raw.githubusercontent.com/actuallyaridan/NeoFreeBird/refs/heads/main/AltSource.json",
