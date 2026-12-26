@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T21:50:48.281955+00:00",
+  "updatedAt": "2026-12-26T01:58:21.035969+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 73,
-  "sourcesFailed": 43,
-  "appsFetched": 45898,
-  "appsPublished": 43766,
-  "appsGrouped": 4840,
-  "duplicateGroups": 2351,
+  "sourcesSucceeded": 72,
+  "sourcesFailed": 44,
+  "appsFetched": 45574,
+  "appsPublished": 43194,
+  "appsGrouped": 4676,
+  "duplicateGroups": 2273,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16534
+      "apps": 16551
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 115
+      "apps": 120
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10887
+      "apps": 10888
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -105,7 +105,7 @@
     },
     {
       "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
       "apps": 2502
     },
     {
@@ -359,11 +359,6 @@
       "apps": 6
     },
     {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
-      "apps": 347
-    },
-    {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
@@ -485,7 +480,7 @@
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "url": "https://madari.media/nightly/repo.json",
@@ -541,6 +536,10 @@
     },
     {
       "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "error": "<urlopen error timed out>"
     },
     {
