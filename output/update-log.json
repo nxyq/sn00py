@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T01:58:21.035969+00:00",
+  "updatedAt": "2026-12-26T08:06:00.715693+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 72,
-  "sourcesFailed": 44,
-  "appsFetched": 45574,
-  "appsPublished": 43194,
-  "appsGrouped": 4676,
-  "duplicateGroups": 2273,
+  "sourcesSucceeded": 73,
+  "sourcesFailed": 43,
+  "appsFetched": 34851,
+  "appsPublished": 32724,
+  "appsGrouped": 4795,
+  "duplicateGroups": 2327,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16551
+      "apps": 16560
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 120
+      "apps": 116
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10888
+      "apps": 10891
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -309,11 +309,6 @@
       "apps": 0
     },
     {
-      "url": "https://ipa.thuthuatjb.com/repo",
-      "resolved": "https://ipa.thuthuatjb.com/repo/",
-      "apps": 11079
-    },
-    {
       "url": "https://qingsongqian.github.io/all.html",
       "resolved": "https://qingsongqian.github.io/all.html",
       "apps": 59
@@ -357,6 +352,16 @@
       "url": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "resolved": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "apps": 6
+    },
+    {
+      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "resolved": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "apps": 1
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
+      "apps": 347
     },
     {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
@@ -475,6 +480,10 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "url": "https://ipa.thuthuatjb.com/repo",
+      "error": "The read operation timed out"
+    },
+    {
       "url": "https://ittza7aa.com/repo.json",
       "error": "HTTP Error 404: Not Found"
     },
@@ -533,14 +542,6 @@
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
