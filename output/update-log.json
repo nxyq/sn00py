@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T02:10:40.988533+00:00",
+  "updatedAt": "2026-12-27T08:55:16.583468+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 73,
-  "sourcesFailed": 43,
-  "appsFetched": 45957,
-  "appsPublished": 43829,
-  "appsGrouped": 4859,
-  "duplicateGroups": 2340,
+  "sourcesSucceeded": 64,
+  "sourcesFailed": 52,
+  "appsFetched": 43891,
+  "appsPublished": 43582,
+  "appsGrouped": 4814,
+  "duplicateGroups": 2289,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16560
+      "apps": 16564
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,12 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 123
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
-      "apps": 1988
+      "apps": 121
     },
     {
       "url": "https://pokemmo.eu/altstore/",
@@ -46,17 +41,12 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 209
+      "apps": 210
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
       "resolved": "https://community-apps.sidestore.io/sidecommunity.json",
       "apps": 23
-    },
-    {
-      "url": "https://tiny.one/SpotC",
-      "resolved": "https://raw.githubusercontent.com/yodaluca23/SpotC-AltStore-Repo/main/AltStore%20Repo.json",
-      "apps": 3
     },
     {
       "url": "https://css.eyz.ink/appstore",
@@ -89,11 +79,6 @@
       "apps": 13
     },
     {
-      "url": "https://raw.githubusercontent.com/notrifty1/riftysrepo/refs/heads/main/reposource.json",
-      "resolved": "https://raw.githubusercontent.com/notrifty1/riftysrepo/refs/heads/main/reposource.json",
-      "apps": 43
-    },
-    {
       "url": "https://altstore.oatmealdome.me/",
       "resolved": "https://altstore.oatmealdome.me/",
       "apps": 2
@@ -105,7 +90,7 @@
     },
     {
       "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
       "apps": 2502
     },
     {
@@ -149,11 +134,6 @@
       "apps": 1
     },
     {
-      "url": "https://github.com/khcrysalis/Feather/raw/main/app-repo.json",
-      "resolved": "https://raw.githubusercontent.com/claration/feather/main/app-repo.json",
-      "apps": 1
-    },
-    {
       "url": "https://therealfoxster.github.io/altsource/apps.json",
       "resolved": "https://therealfoxster.github.io/altsource/apps.json",
       "apps": 2
@@ -182,11 +162,6 @@
       "url": "https://theodyssey.dev/altstore/odysseysource.json",
       "resolved": "https://theodyssey.dev/altstore/odysseysource.json",
       "apps": 2
-    },
-    {
-      "url": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
-      "resolved": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
-      "apps": 18
     },
     {
       "url": "https://alt.crystall1ne.dev",
@@ -264,11 +239,6 @@
       "apps": 1
     },
     {
-      "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/theta.json",
-      "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/theta.json",
-      "apps": 1
-    },
-    {
       "url": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/apps.json",
       "resolved": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/apps.json",
       "apps": 1
@@ -334,11 +304,6 @@
       "apps": 116
     },
     {
-      "url": "https://raw.githubusercontent.com/RealBlackAstronaut/CelestialRepo/main/CelestialRepo.json",
-      "resolved": "https://raw.githubusercontent.com/RealBlackAstronaut/CelestialRepo/main/CelestialRepo.json",
-      "apps": 6
-    },
-    {
       "url": "https://raw.githubusercontent.com/TheNightmanCodeth/chromium-ios/master/altstore-source.json",
       "resolved": "https://raw.githubusercontent.com/TheNightmanCodeth/chromium-ios/master/altstore-source.json",
       "apps": 1
@@ -346,16 +311,6 @@
     {
       "url": "https://raw.githubusercontent.com/WhySooooFurious/Ultimate-Sideloading-Guide/refs/heads/main/app-repo.json",
       "resolved": "https://raw.githubusercontent.com/WhySooooFurious/Ultimate-Sideloading-Guide/refs/heads/main/app-repo.json",
-      "apps": 6
-    },
-    {
-      "url": "https://raw.githubusercontent.com/YourName028/System-Apps/main/repo.json",
-      "resolved": "https://raw.githubusercontent.com/YourName028/System-Apps/main/repo.json",
-      "apps": 3
-    },
-    {
-      "url": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
-      "resolved": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "apps": 6
     },
     {
@@ -380,8 +335,16 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
       "url": "https://qnblackcat.github.io/AltStore/apps.json",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://tiny.one/SpotC",
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/arichornloveralt/arichornloveralt.github.io/main/apps.json",
@@ -398,6 +361,10 @@
     {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/notrifty1/riftysrepo/refs/heads/main/reposource.json",
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -417,7 +384,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/AntonP29/AntonP29-Repo/refs/heads/main/repo.json",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://balackburn.github.io/Apollo/apps.json",
@@ -428,12 +395,24 @@
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'appmarket.tech'. (_ssl.c:1011)>"
     },
     {
+      "url": "https://github.com/khcrysalis/Feather/raw/main/app-repo.json",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
       "url": "https://altstore.ignitedemulator.com",
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "url": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/refs/heads/main/apps.json",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/theta.json",
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://repo.ethsign.fyi",
@@ -496,6 +475,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://raw.githubusercontent.com/RealBlackAstronaut/CelestialRepo/main/CelestialRepo.json",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/YourName028/System-Apps/main/repo.json",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
       "url": "https://raw.githubusercontent.com/actuallyaridan/NeoFreeBird/refs/heads/main/AltSource.json",
       "error": "HTTP Error 404: Not Found"
     },
@@ -504,12 +491,16 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
+      "error": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
       "url": "https://raw.githubusercontent.com/qnblackcat/AltStore/gh-pages/apps.json",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/sinceohsix/lcdl-repo/refs/heads/main/repo.json",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/ssalggnikool/.github/refs/heads/main/b.json",
