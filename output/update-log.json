@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T22:51:43.266661+00:00",
+  "updatedAt": "2026-12-27T02:10:40.988533+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 71,
-  "sourcesFailed": 45,
-  "appsFetched": 45273,
-  "appsPublished": 42885,
-  "appsGrouped": 4375,
-  "duplicateGroups": 2241,
+  "sourcesSucceeded": 73,
+  "sourcesFailed": 43,
+  "appsFetched": 45957,
+  "appsPublished": 43829,
+  "appsGrouped": 4859,
+  "duplicateGroups": 2340,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16556
+      "apps": 16560
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -46,7 +46,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 210
+      "apps": 209
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10899
+      "apps": 10900
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -279,6 +279,11 @@
       "apps": 1
     },
     {
+      "url": "https://apps.nabzclan.vip/repos/altstore.php",
+      "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
+      "apps": 333
+    },
+    {
       "url": "https://apps.sidestore.io/",
       "resolved": "https://apps.sidestore.io/",
       "apps": 1
@@ -352,6 +357,11 @@
       "url": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "resolved": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "apps": 6
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
+      "apps": 347
     },
     {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
@@ -434,10 +444,6 @@
       "error": "not a supported JSON feed"
     },
     {
-      "url": "https://apps.nabzclan.vip/repos/altstore.php",
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-    },
-    {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
@@ -487,7 +493,7 @@
     },
     {
       "url": "https://nabzclan.vip/repos/esign.php",
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/actuallyaridan/NeoFreeBird/refs/heads/main/AltSource.json",
@@ -535,10 +541,6 @@
     },
     {
       "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "error": "<urlopen error timed out>"
     },
     {
