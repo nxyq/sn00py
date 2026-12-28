@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-28T05:27:18.854364+00:00",
+  "updatedAt": "2026-12-28T14:49:41.708622+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 72,
-  "sourcesFailed": 44,
-  "appsFetched": 45646,
-  "appsPublished": 43298,
-  "appsGrouped": 4699,
-  "duplicateGroups": 2266,
+  "sourcesSucceeded": 73,
+  "sourcesFailed": 43,
+  "appsFetched": 46012,
+  "appsPublished": 43906,
+  "appsGrouped": 4880,
+  "duplicateGroups": 2349,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16607
+      "apps": 16611
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 994
+      "apps": 993
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 103
+      "apps": 110
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10909
+      "apps": 10912
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -281,7 +281,7 @@
     {
       "url": "https://apps.nabzclan.vip/repos/altstore.php",
       "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
-      "apps": 334
+      "apps": 340
     },
     {
       "url": "https://apps.sidestore.io/",
@@ -357,6 +357,11 @@
       "url": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "resolved": "https://raw.githubusercontent.com/jay-goobuh/samhub/main/apps",
       "apps": 6
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
+      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
+      "apps": 347
     },
     {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
@@ -536,10 +541,6 @@
     },
     {
       "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "error": "<urlopen error timed out>"
     },
     {
