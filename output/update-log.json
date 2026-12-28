@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-28T00:01:59.171655+00:00",
+  "updatedAt": "2026-12-28T05:27:18.854364+00:00",
   "sourcesTotal": 116,
   "sourcesSucceeded": 72,
   "sourcesFailed": 44,
-  "appsFetched": 45639,
-  "appsPublished": 43286,
+  "appsFetched": 45646,
+  "appsPublished": 43298,
   "appsGrouped": 4699,
-  "duplicateGroups": 2268,
+  "duplicateGroups": 2266,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16600
+      "apps": 16607
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 996
+      "apps": 994
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 105
+      "apps": 103
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10905
+      "apps": 10909
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -528,7 +528,7 @@
     },
     {
       "url": "https://rickowens.su/repo.json",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
