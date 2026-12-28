@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T20:20:05.640700+00:00",
+  "updatedAt": "2026-12-28T00:01:59.171655+00:00",
   "sourcesTotal": 116,
   "sourcesSucceeded": 72,
   "sourcesFailed": 44,
-  "appsFetched": 45632,
-  "appsPublished": 43274,
-  "appsGrouped": 4695,
-  "duplicateGroups": 2262,
+  "appsFetched": 45639,
+  "appsPublished": 43286,
+  "appsGrouped": 4699,
+  "duplicateGroups": 2268,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16589
+      "apps": 16600
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 110
+      "apps": 105
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -111,7 +111,7 @@
     {
       "url": "https://repo.owo.network/",
       "resolved": "https://repo.owo.network/",
-      "apps": 154
+      "apps": 155
     },
     {
       "url": "https://apps.altstore.io/",
@@ -528,7 +528,7 @@
     },
     {
       "url": "https://rickowens.su/repo.json",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
@@ -540,7 +540,7 @@
     },
     {
       "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
