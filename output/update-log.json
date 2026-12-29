@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-28T14:49:41.708622+00:00",
+  "updatedAt": "2026-12-29T00:03:11.312567+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 73,
-  "sourcesFailed": 43,
-  "appsFetched": 46012,
-  "appsPublished": 43906,
-  "appsGrouped": 4880,
-  "duplicateGroups": 2349,
+  "sourcesSucceeded": 74,
+  "sourcesFailed": 42,
+  "appsFetched": 46031,
+  "appsPublished": 43918,
+  "appsGrouped": 4878,
+  "duplicateGroups": 2355,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16611
+      "apps": 16621
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 993
+      "apps": 998
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 110
+      "apps": 111
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10912
+      "apps": 10914
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -359,6 +359,11 @@
       "apps": 6
     },
     {
+      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "resolved": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "apps": 1
+    },
+    {
       "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
       "apps": 347
@@ -441,7 +446,7 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "not a supported JSON feed"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -481,7 +486,7 @@
     },
     {
       "url": "https://ittza7aa.com/repo.json",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
@@ -533,15 +538,11 @@
     },
     {
       "url": "https://rickowens.su/repo.json",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
