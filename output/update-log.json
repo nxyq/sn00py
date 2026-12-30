@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T02:29:57.453616+00:00",
+  "updatedAt": "2026-12-30T09:52:03.367144+00:00",
   "sourcesTotal": 116,
   "sourcesSucceeded": 72,
   "sourcesFailed": 44,
-  "appsFetched": 45717,
-  "appsPublished": 43365,
-  "appsGrouped": 4723,
-  "duplicateGroups": 2279,
+  "appsFetched": 45691,
+  "appsPublished": 43347,
+  "appsGrouped": 4724,
+  "duplicateGroups": 2283,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16618
+      "apps": 16595
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 113
+      "apps": 108
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10930
+      "apps": 10932
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -105,7 +105,7 @@
     },
     {
       "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
       "apps": 2502
     },
     {
