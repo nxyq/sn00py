@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T11:11:19.743322+00:00",
+  "updatedAt": "2026-12-31T18:52:34.029375+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 73,
-  "sourcesFailed": 43,
-  "appsFetched": 45721,
-  "appsPublished": 43383,
-  "appsGrouped": 4724,
-  "duplicateGroups": 2280,
+  "sourcesSucceeded": 69,
+  "sourcesFailed": 47,
+  "appsFetched": 42950,
+  "appsPublished": 40588,
+  "appsGrouped": 4386,
+  "duplicateGroups": 2221,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16596
+      "apps": 16601
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 108
+      "apps": 117
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -59,11 +59,6 @@
       "apps": 3
     },
     {
-      "url": "https://css.eyz.ink/appstore",
-      "resolved": "https://css.eyz.ink/appstore",
-      "apps": 0
-    },
-    {
       "url": "https://xitrix.github.io/iTorrent/AltStore.json",
       "resolved": "https://xitrix.github.io/iTorrent/AltStore.json",
       "apps": 1
@@ -76,7 +71,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10953
+      "apps": 10956
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -104,14 +99,9 @@
       "apps": 4
     },
     {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "apps": 2502
-    },
-    {
       "url": "https://repo.owo.network/",
       "resolved": "https://repo.owo.network/",
-      "apps": 162
+      "apps": 163
     },
     {
       "url": "https://apps.altstore.io/",
@@ -279,11 +269,6 @@
       "apps": 1
     },
     {
-      "url": "https://apps.nabzclan.vip/repos/altstore.php",
-      "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
-      "apps": 358
-    },
-    {
       "url": "https://apps.sidestore.io/",
       "resolved": "https://apps.sidestore.io/",
       "apps": 1
@@ -311,7 +296,7 @@
     {
       "url": "https://ipa.thuthuatjb.com/repo",
       "resolved": "https://ipa.thuthuatjb.com/repo/",
-      "apps": 11079
+      "apps": 11151
     },
     {
       "url": "https://qingsongqian.github.io/all.html",
@@ -359,11 +344,6 @@
       "apps": 6
     },
     {
-      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "resolved": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "apps": 1
-    },
-    {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
@@ -396,8 +376,16 @@
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
+      "url": "https://css.eyz.ink/appstore",
+      "error": "Remote end closed connection without response"
+    },
+    {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -441,7 +429,11 @@
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "not a supported JSON feed"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "url": "https://apps.nabzclan.vip/repos/altstore.php",
+      "error": "HTTP Error 520: <none>"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -481,7 +473,7 @@
     },
     {
       "url": "https://ittza7aa.com/repo.json",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
@@ -493,7 +485,7 @@
     },
     {
       "url": "https://nabzclan.vip/repos/esign.php",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 520: <none>"
     },
     {
       "url": "https://raw.githubusercontent.com/actuallyaridan/NeoFreeBird/refs/heads/main/AltSource.json",
@@ -538,6 +530,10 @@
     {
       "url": "https://tweakrain.pages.dev/ios/altstore.json",
       "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "error": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
