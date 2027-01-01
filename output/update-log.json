@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T13:45:14.172602+00:00",
+  "updatedAt": "2027-01-01T21:07:54.483376+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 71,
-  "sourcesFailed": 45,
-  "appsFetched": 43664,
-  "appsPublished": 41556,
-  "appsGrouped": 4899,
-  "duplicateGroups": 2325,
+  "sourcesSucceeded": 72,
+  "sourcesFailed": 44,
+  "appsFetched": 46170,
+  "appsPublished": 44064,
+  "appsGrouped": 4911,
+  "duplicateGroups": 2366,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16612
+      "apps": 16615
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 999
+      "apps": 998
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10958
+      "apps": 10960
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -102,6 +102,11 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -390,10 +395,6 @@
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "error": "not a supported JSON feed"
-    },
-    {
       "url": "https://repo.realmzer.xyz",
       "error": "HTTP Error 522: <none>"
     },
@@ -483,7 +484,7 @@
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
-      "error": "<urlopen error [Errno -2] Name or service not known>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "url": "https://madari.media/nightly/repo.json",
