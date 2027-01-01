@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T23:59:22.926240+00:00",
+  "updatedAt": "2027-01-01T05:17:58.953694+00:00",
   "sourcesTotal": 116,
   "sourcesSucceeded": 72,
   "sourcesFailed": 44,
-  "appsFetched": 45810,
-  "appsPublished": 43470,
+  "appsFetched": 45815,
+  "appsPublished": 43477,
   "appsGrouped": 4731,
-  "duplicateGroups": 2284,
+  "duplicateGroups": 2285,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16604
+      "apps": 16609
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 112
+      "apps": 111
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10957
+      "apps": 10958
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -480,7 +480,7 @@
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
-      "error": "<urlopen error [Errno -2] Name or service not known>"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "url": "https://madari.media/nightly/repo.json",
