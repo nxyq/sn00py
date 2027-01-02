@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T21:07:54.483376+00:00",
+  "updatedAt": "2027-01-02T02:03:16.425137+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 72,
-  "sourcesFailed": 44,
-  "appsFetched": 46170,
-  "appsPublished": 44064,
-  "appsGrouped": 4911,
-  "duplicateGroups": 2366,
+  "sourcesSucceeded": 71,
+  "sourcesFailed": 45,
+  "appsFetched": 43318,
+  "appsPublished": 40986,
+  "appsGrouped": 4723,
+  "duplicateGroups": 2246,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 115
+      "apps": 109
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -46,7 +46,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "resolved": "https://ipa.cypwn.xyz/cypwn.json",
-      "apps": 209
+      "apps": 210
     },
     {
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
@@ -102,11 +102,6 @@
       "url": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "resolved": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
       "apps": 4
-    },
-    {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "resolved": "https://web.archive.org/web/20240828174035/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "apps": 2502
     },
     {
       "url": "https://repo.owo.network/",
@@ -187,6 +182,11 @@
       "url": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
       "resolved": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
       "apps": 18
+    },
+    {
+      "url": "https://alt.crystall1ne.dev",
+      "resolved": "https://alt.crystall1ne.dev",
+      "apps": 2
     },
     {
       "url": "https://pokemmo.com/altstore/",
@@ -354,11 +354,6 @@
       "apps": 6
     },
     {
-      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "resolved": "https://web.archive.org/web/20250302212755if_/https://repo.realmzer.xyz/",
-      "apps": 347
-    },
-    {
       "url": "https://website.burrito.software/altstore/channels/burritosource.json",
       "resolved": "https://website.burrito.software/altstore/channels/burritosource.json",
       "apps": 7
@@ -393,6 +388,10 @@
     {
       "url": "https://repo.whoeevee.com/esign",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://repo.realmzer.xyz",
@@ -431,16 +430,12 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://alt.crystall1ne.dev",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
       "url": "https://repo.ethsign.fyi",
       "error": "<urlopen error timed out>"
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "not a supported JSON feed"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -480,7 +475,7 @@
     },
     {
       "url": "https://ittza7aa.com/repo.json",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
@@ -540,6 +535,10 @@
     },
     {
       "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
       "error": "<urlopen error timed out>"
     },
     {
