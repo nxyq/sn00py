@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T02:03:16.425137+00:00",
+  "updatedAt": "2027-01-02T08:56:01.495131+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 71,
-  "sourcesFailed": 45,
+  "sourcesSucceeded": 70,
+  "sourcesFailed": 46,
   "appsFetched": 43318,
-  "appsPublished": 40986,
-  "appsGrouped": 4723,
-  "duplicateGroups": 2246,
+  "appsPublished": 40988,
+  "appsGrouped": 4725,
+  "duplicateGroups": 2247,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16615
+      "apps": 16628
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
@@ -21,7 +21,7 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 109
+      "apps": 95
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10960
+      "apps": 10963
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -182,11 +182,6 @@
       "url": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
       "resolved": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
       "apps": 18
-    },
-    {
-      "url": "https://alt.crystall1ne.dev",
-      "resolved": "https://alt.crystall1ne.dev",
-      "apps": 2
     },
     {
       "url": "https://pokemmo.com/altstore/",
@@ -430,12 +425,16 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://alt.crystall1ne.dev",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+    },
+    {
       "url": "https://repo.ethsign.fyi",
       "error": "<urlopen error timed out>"
     },
     {
       "url": "https://alt.thatstel.la/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "not a supported JSON feed"
     },
     {
       "url": "https://binnichtaktiv.signapp.me/repo/esign.json",
@@ -475,7 +474,7 @@
     },
     {
       "url": "https://ittza7aa.com/repo.json",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://lo-cafe/winston-altstore/main/apps.json",
@@ -535,7 +534,7 @@
     },
     {
       "url": "https://web.archive.org/web/20210225095501if_/https://appybois.com/",
-      "error": "<urlopen error [Errno 111] Connection refused>"
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
