@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2027-01-02T08:56:01.495131+00:00",
+  "updatedAt": "2027-01-02T15:58:47.385038+00:00",
   "sourcesTotal": 116,
-  "sourcesSucceeded": 70,
-  "sourcesFailed": 46,
-  "appsFetched": 43318,
-  "appsPublished": 40988,
-  "appsGrouped": 4725,
-  "duplicateGroups": 2247,
+  "sourcesSucceeded": 71,
+  "sourcesFailed": 45,
+  "appsFetched": 59850,
+  "appsPublished": 57494,
+  "appsGrouped": 11546,
+  "duplicateGroups": 9064,
   "successfulSources": [
     {
       "url": "https://fastsign.dev/repo.json",
       "resolved": "https://fastsign.dev/repo.json",
-      "apps": 16628
+      "apps": 23631
     },
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "resolved": "https://fastsign.dev/repo.lite.json",
-      "apps": 998
+      "apps": 1000
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "resolved": "https://fastsign.dev/repo.lite.altstore.json",
-      "apps": 95
+      "apps": 119
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://repository.apptesters.org",
       "resolved": "https://repository.apptesters.org",
-      "apps": 10963
+      "apps": 17962
     },
     {
       "url": "https://repo.madari.media/nightly/repo.json",
@@ -104,9 +104,14 @@
       "apps": 4
     },
     {
+      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "resolved": "https://web.archive.org/web/20240828174035if_/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "apps": 2502
+    },
+    {
       "url": "https://repo.owo.network/",
       "resolved": "https://repo.owo.network/",
-      "apps": 163
+      "apps": 164
     },
     {
       "url": "https://apps.altstore.io/",
@@ -271,7 +276,7 @@
     {
       "url": "https://apps.nabzclan.vip/repos/altstore.php",
       "resolved": "https://apps.nabzclan.vip/repos/altstore.php",
-      "apps": 358
+      "apps": 359
     },
     {
       "url": "https://apps.sidestore.io/",
@@ -385,10 +390,6 @@
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
-      "url": "https://web.archive.org/web/20240828224000/https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "url": "https://repo.realmzer.xyz",
       "error": "HTTP Error 522: <none>"
     },
@@ -426,7 +427,7 @@
     },
     {
       "url": "https://alt.crystall1ne.dev",
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "url": "https://repo.ethsign.fyi",
@@ -538,7 +539,7 @@
     },
     {
       "url": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "url": "https://www.sachcharak.com/esign/repo/RAK.json",
